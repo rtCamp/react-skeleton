@@ -1,12 +1,24 @@
-# React Skeleton
+# Frappe UI React Starter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This template provides a minimal setup start frontend development of Frappe apps with React working in Vite.
 
 - This is a monorepo(aka multi-package repository) that uses [workspace](https://pnpm.io/workspaces).
 - It uses [vite](https://vite.dev/), a build tool that aims to provide a faster and leaner development experience for modern web projects.
 
+## Usage
+This template is designed to be cloned into an existing Frappe app.
+For example, if your app is named inventory, you can clone this template into your app’s root directory using degit.
+
+```
+cd apps/inventory
+npx degit rtCamp/react-skeleton#frappe-ui-react-starter frontend
+cd frontend
+pnpm install # Run nvm use to ensure you use the correct node version number.
+pnpm dev
+```
+
 - The application lives in `packages/app` directory, where you can import components from the packages ui directory.
-- The storybook lives in `packages/storybook-config` directory.
+- The storybook congiguration lives in `packages/storybook-config` directory for your components however stories live inside the components folder.
 - All configurations have been consolidated into a single `@react-skeleton/shared-config` package with granular exports for easier maintenance and dependency management.
 
 # Local Setup
